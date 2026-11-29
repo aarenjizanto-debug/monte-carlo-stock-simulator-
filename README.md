@@ -42,3 +42,7 @@ python "monte carlo.py"
 QuantLab India is my automated algorithmic trading platform for Indian markets. It uses Zerodha’s Kite Connect API to place live equity orders with real capital.
 
 **How an equity order reaches the broker.** QuantLab runs the trading algorithm. When the algorithm calls for an equity purchase or sale, QuantLab sends the order request through Kite Connect to Zerodha. Submitting a request and receiving a fill are separate events. The account also has the NSE futures and options (NFO) segment enabled, including put options.
+
+![QuantLab scanner showing IRFC as a buy candidate and RELIANCE on watch](docs/quantlab-equity-scanner.webp)
+
+*QuantLab India equity scanner, 29 November 2026. IRFC is flagged as a buy candidate while RELIANCE remains on watch. Both rows are awaiting entry.*
