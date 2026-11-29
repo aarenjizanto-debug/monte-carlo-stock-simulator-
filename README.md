@@ -39,4 +39,6 @@ python "monte carlo.py"
 
 ## Related project — QuantLab India
 
-QuantLab India is my automated algorithmic trading platform for Indian markets. It uses Zerodha’s Kite Connect API to place live equity orders with real capital. The NSE futures and options (NFO) segment is also enabled for futures and options, including puts.
+QuantLab India is my automated algorithmic trading platform for Indian markets. It uses Zerodha’s Kite Connect API to place live equity orders with real capital.
+
+**How an equity order reaches the broker.** QuantLab runs the trading algorithm. When the algorithm calls for an equity purchase or sale, QuantLab sends the order request through Kite Connect to Zerodha. Submitting a request and receiving a fill are separate events. The account also has the NSE futures and options (NFO) segment enabled, including put options.
