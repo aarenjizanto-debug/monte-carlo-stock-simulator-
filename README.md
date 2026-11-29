@@ -36,3 +36,7 @@ python "monte carlo.py"
 ```
 
 [experiment.py](experiment.py) prints the table and regenerates the chart. [monte carlo.py](monte%20carlo.py) plots 50 sample paths and overlays the exact lognormal density on the histogram of all 10,000 terminal prices. Both use [gbm.py](gbm.py).
+
+## Related project — QuantLab India
+
+QuantLab India is my automated algorithmic trading platform for Indian markets. It uses Zerodha’s Kite Connect API to place live equity orders with real capital. The NSE futures and options (NFO) segment is also enabled for futures and options, including puts.
